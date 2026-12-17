@@ -1,16 +1,14 @@
-## Hi there 👋
+# Latest Group Link
 
-<!--
-**latestgrouplink/latestgrouplink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Latest WhatsApp group links for jobs, study, business and more — reviewed before listing, free to join.
 
-Here are some ideas to get you started:
+## What you can find
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Pakistan government jobs WhatsApp groups
+- MDCAT and study preparation groups
+- Business, freelancing and earning groups
+- Islamic, entertainment and friendship groups
+
+Every group is reviewed before listing, and joining is free.
+
+Website: [Latest Group Link](https://latestgrouplink.com/)
